@@ -1,0 +1,4 @@
+{"ts": "2026-12-06T15:18:27.439006+00:00", "event": "key_check", "key": "OPENROUTER_API_KEY", "present": false, "fingerprint": null}
+{"ts": "2026-12-06T15:18:41.144242+00:00", "event": "guardrail_block", "reason": "missing_citation", "detail": "Validation failed for field with errors: answer has no document citation"}
+{"ts": "2026-12-06T15:22:15.315909+00:00", "event": "key_check", "key": "OPENROUTER_API_KEY", "present": true, "fingerprint": "0b5f0016"}
+{"ts": "2026-12-06T15:22:28.349417+00:00", "event": "guardrail_block", "reason": "missing_citation", "detail": "Validation failed for field with errors: answer has no document citation"}
