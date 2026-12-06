@@ -1,0 +1,2 @@
+{"ts": "2026-12-06T15:16:11.711663+00:00", "actor": "demo", "prompt": "answer_prompt", "from": null, "to": "v1", "checksum": "797e436ba30b", "reason": "初始上线版本"}
+{"ts": "2026-12-06T15:16:11.712446+00:00", "actor": "demo", "prompt": "answer_prompt", "from": "v1", "to": "v2", "checksum": "a842f11761d0", "reason": "v2 增加引用格式要求"}
