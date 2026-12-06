@@ -1,0 +1,12 @@
+# staging 环境：与 prod 同构，接云端小档位做联调与评估门禁
+service:
+  port: 8014
+  max_concurrent: 4
+llm:
+  base_url: "https://openrouter.ai/api/v1"
+  model: "qwen/qwen3-235b-a22b-2507"
+cache:
+  exact_ttl_s: 300
+  semantic_threshold: 0.75
+limits:
+  rate_per_user_per_min: 120

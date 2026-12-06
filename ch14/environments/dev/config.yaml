@@ -1,0 +1,12 @@
+# dev 环境：本机调试口径，抽取式回答即可，不调云端模型
+service:
+  port: 8014
+  max_concurrent: 2
+llm:
+  base_url: ""        # 空 = 抽取式模式
+  model: ""
+cache:
+  exact_ttl_s: 30
+  semantic_threshold: 0.70
+limits:
+  rate_per_user_per_min: 60

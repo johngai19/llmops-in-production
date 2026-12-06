@@ -1,0 +1,12 @@
+# prod 环境：与 staging 同构，仅参数不同（并发、缓存、限流按容量规划取值）
+service:
+  port: 8014
+  max_concurrent: 16
+llm:
+  base_url: "https://openrouter.ai/api/v1"
+  model: "qwen/qwen3-235b-a22b-2507"
+cache:
+  exact_ttl_s: 3600
+  semantic_threshold: 0.80
+limits:
+  rate_per_user_per_min: 300

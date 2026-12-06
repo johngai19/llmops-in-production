@@ -1,0 +1,15 @@
+# 第 14 章 IaC 要点示例：同一镜像、同一 compose 结构，靠环境目录换参数。
+# 用法：APP_ENV=prod docker compose up --build
+# 密钥只经宿主机环境变量传入（OPENROUTER_API_KEY），不写进仓库。
+services:
+  kb-qa:
+    build:
+      context: ..
+      dockerfile: ch14/Dockerfile
+    ports:
+      - "8014:8014"
+    environment:
+      - APP_ENV=${APP_ENV:-dev}
+      - OPENROUTER_API_KEY=${OPENROUTER_API_KEY:-}
+    volumes:
+      - ./environments/${APP_ENV:-dev}/config.yaml:/app/config.yaml:ro
