@@ -1,0 +1,4 @@
+{"question": "HY-K55 的皮带张紧检查周期是多少小时？", "answer_online": "皮带张紧检查的周期为每 1000 小时 一次。", "sources_online": ["MAN-005"], "user_hash": "61d19062", "label": null}
+{"question": "HY-K55 的润滑油更换周期是多少？", "answer_online": "润滑油更换的周期为每 2000 小时 一次。", "sources_online": ["MAN-001"], "user_hash": "6bcf143a", "label": null}
+{"question": "设备保修期内可以自己拆油泵吗？", "answer_online": "HY-K55 空压机运行中报故障码 EK04，对应故障为「油压低于下限」，设备自动停机并锁定启动。", "sources_online": ["PRO-013"], "user_hash": "e83f10dc", "label": null}
+{"question": "HY-B200 报故障码 EB01 应如何处理？", "answer_online": "HY-B200 工业泵运行中报故障码 EB01，对应故障为「排气温度过高」，设备自动停机并锁定启动。", "sources_online": ["PRO-033"], "user_hash": "6bcf143a", "label": null}
