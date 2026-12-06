@@ -1,0 +1,17 @@
+# 第 2 章：LiteLLM 网关配置——两个后端、按档位路由
+# 档位口径：
+#   kb-fast  ：本地 Ollama 小模型，低成本、高频简单问答
+#   kb-smart ：OpenRouter 云端模型，能力强、按量付费
+# 钥只经环境变量注入：OPENROUTER_API_KEY（见 ch13 的密钥口径）。
+model_list:
+  - model_name: kb-fast
+    litellm_params:
+      model: ollama/qwen3:1.7b
+      api_base: http://127.0.0.1:11434
+  - model_name: kb-smart
+    litellm_params:
+      model: openrouter/qwen/qwen3-235b-a22b-2507
+      api_key: os.environ/OPENROUTER_API_KEY
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY
