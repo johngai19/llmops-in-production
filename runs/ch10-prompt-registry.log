@@ -1,0 +1,23 @@
+activated answer_prompt: None -> v1 (checksum 797e436ba30b) by demo: 初始上线版本
+rendered with v1:
+你是设备知识库问答助手。只依据下面的上下文回答问题，不知道就说不知道。
+
+上下文：
+（上下文略）
+
+问题：润滑油周期？
+
+activated answer_prompt: v1 -> v2 (checksum a842f11761d0) by demo: v2 增加引用格式要求
+rendered with v2:
+你是设备知识库问答助手。只依据下面的上下文回答问题，不知道就说不知道。
+回答末尾必须另起一行注明引用，格式为「引用：<文档编号>」。
+
+上下文：
+（上下文略）
+
+问题：润滑油周期？
+
+--- audit log ---
+{"ts": "2026-12-06T15:16:11.711663+00:00", "actor": "demo", "prompt": "answer_prompt", "from": null, "to": "v1", "checksum": "797e436ba30b", "reason": "初始上线版本"}
+{"ts": "2026-12-06T15:16:11.712446+00:00", "actor": "demo", "prompt": "answer_prompt", "from": "v1", "to": "v2", "checksum": "a842f11761d0", "reason": "v2 增加引用格式要求"}
+

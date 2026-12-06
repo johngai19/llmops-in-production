@@ -1,0 +1,7 @@
+[miss sim=0.0] HY-K55 的润滑油更换周期是多少？ -> ['MAN-001']
+[exact HIT] HY-K55 的润滑油更换周期是多少？
+[semantic HIT sim=0.909] HY-K55 的润滑油更换周期是多久？
+[miss sim=0.585] HY-K75 的冷却液更换周期是多少个月？ -> ['MAN-016']
+[semantic HIT sim=0.836] HY-K75 的冷却液更换周期是多久？
+exact: hits=1 misses=4
+semantic: hits=2 misses=2

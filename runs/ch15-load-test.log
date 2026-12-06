@@ -1,0 +1,6 @@
+{'concurrency': 1, 'requests': 40, 'ok': 40, 'rejected_429': 0, 'wall_s': 4.18, 'throughput_rps': 9.56, 'p50_ms': 99.9, 'p95_ms': 103.7}
+{'concurrency': 4, 'requests': 40, 'ok': 40, 'rejected_429': 0, 'wall_s': 1.01, 'throughput_rps': 39.7, 'p50_ms': 99.8, 'p95_ms': 103.2}
+{'concurrency': 8, 'requests': 40, 'ok': 40, 'rejected_429': 0, 'wall_s': 1.05, 'throughput_rps': 38.27, 'p50_ms': 198.2, 'p95_ms': 294.4}
+{'concurrency': 16, 'requests': 40, 'ok': 20, 'rejected_429': 20, 'wall_s': 0.55, 'throughput_rps': 36.42, 'p50_ms': 267.9, 'p95_ms': 350.3}
+{'concurrency': 32, 'requests': 40, 'ok': 16, 'rejected_429': 24, 'wall_s': 0.4, 'throughput_rps': 39.79, 'p50_ms': 237.8, 'p95_ms': 390.6}
+wrote /home/ccbox/llmops-book-code/code/ch15/load_results.json

@@ -1,0 +1,3 @@
+stream: 5 chunks, first at 0.43s, last at 0.69s
+burst of 20: ok=12 rejected(429)=8
+final stats: {'completed': 13, 'rejected': 8, 'inflight': 0}

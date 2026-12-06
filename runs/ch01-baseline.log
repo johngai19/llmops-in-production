@@ -1,0 +1,18 @@
+health: {'status': 'ok', 'docs': 240}
+Q001 mode=extractive sources=['MAN-097'] gold=['MAN-097'] hit=True
+  answer: 润滑油更换的周期为每 6000 小时 一次。
+Q002 mode=extractive sources=['PRO-013'] gold=['PRO-013'] hit=True
+  answer: HY-K55 空压机运行中报故障码 EK04，对应故障为「油压低于下限」，设备自动停机并锁定启动。
+Q003 mode=extractive sources=['PRO-033'] gold=['PRO-036'] hit=False
+  answer: HY-B200 工业泵运行中报故障码 EB01，对应故障为「排气温度过高」，设备自动停机并锁定启动。
+Q004 mode=extractive sources=['NOT-006'] gold=['NOT-006'] hit=True
+  answer: HY-K110 的端盖螺栓紧固扭矩调整为 65 N·m，按对角顺序分两次拧紧，第二次拧紧前间隔不少于 10 分钟。
+Q005 mode=extractive sources=['NOT-003'] gold=['NOT-003'] hit=True
+  answer: HY-K110 的地脚螺栓紧固扭矩调整为 210 N·m，按对角顺序分两次拧紧，第二次拧紧前间隔不少于 10 分钟。
+smoke: 4/5 answers cited the gold document
+--- server log tail ---
+INFO:     127.0.0.1:34164 - "POST /ask HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [2693346]

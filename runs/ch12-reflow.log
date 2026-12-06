@@ -1,0 +1,3 @@
+wrote 40 log lines -> service_log.jsonl
+pool failure: 0 samples -> pool_failure.jsonl
+pool general: 4 samples -> pool_general.jsonl

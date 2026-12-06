@@ -1,0 +1,11 @@
+INFO:     Started server process [2692997]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8014 (Press CTRL+C to quit)
+starting env=dev config={'service': {'port': 8014, 'max_concurrent': 2}, 'llm': {'base_url': '', 'model': ''}, 'cache': {'exact_ttl_s': 30, 'semantic_threshold': 0.7}, 'limits': {'rate_per_user_per_min': 60}}
+INFO:     127.0.0.1:54242 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54256 - "POST /ask HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [2692997]

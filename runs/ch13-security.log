@@ -1,0 +1,10 @@
+OPENROUTER_API_KEY present: True, fingerprint: 0b5f0016
+audit: {'ts': '2026-12-06T15:22:15.315909+00:00', 'event': 'key_check', 'key': 'OPENROUTER_API_KEY', 'present': True, 'fingerprint': '0b5f0016'}
+case1 (with citation):
+guard PASS: 润滑油更换的周期为每 2000 小时 一次。（依据 MAN-001）
+case2 (forces a citation-less answer through the guard):
+audit: {'ts': '2026-12-06T15:22:28.349417+00:00', 'event': 'guardrail_block', 'reason': 'missing_citation', 'detail': 'Validation failed for field with errors: answer has no document citation'}
+guard BLOCKED as expected
+WARNING:opentelemetry.exporter.otlp.proto.http.trace_exporter:Transient error HTTPSConnectionPool(host='hty0gc1ok3.execute-api.us-east-1.amazonaws.com', port=443): Max retries exceeded with url: /v1/traces (Caused by NameResolutionError("HTTPSConnection(host='hty0gc1ok3.execute-api.us-east-1.amazonaws.com', port=443): Failed to resolve 'hty0gc1ok3.execute-api.us-east-1.amazonaws.com' ([Errno -2] Name or service not known)")) encountered while exporting spans batch, retrying in 1.08s.
+WARNING:opentelemetry.exporter.otlp.proto.http.trace_exporter:Transient error HTTPSConnectionPool(host='hty0gc1ok3.execute-api.us-east-1.amazonaws.com', port=443): Max retries exceeded with url: /v1/traces (Caused by NameResolutionError("HTTPSConnection(host='hty0gc1ok3.execute-api.us-east-1.amazonaws.com', port=443): Failed to resolve 'hty0gc1ok3.execute-api.us-east-1.amazonaws.com' ([Errno -2] Name or service not known)")) encountered while exporting spans batch, retrying in 2.00s.
+ERROR:opentelemetry.exporter.otlp.proto.http.trace_exporter:Failed to export spans batch due to timeout, max retries or shutdown.

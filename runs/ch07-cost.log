@@ -1,0 +1,10 @@
+call user=alice model=ollama/qwen3:1.7b usage=24+80
+call user=alice model=ollama/qwen3:1.7b usage=22+80
+call user=bob model=ollama/qwen3:1.7b usage=24+80
+call user=bob model=ollama/qwen3:1.7b usage=22+80
+call user=alice model=openrouter/qwen/qwen3-235b-a22b-2507 usage=19+48
+call user=alice model=openrouter/qwen/qwen3-235b-a22b-2507 usage=17+25
+alice    ollama/qwen3:1.7b                             req=2 tok=46+160 cost=$0.000000
+alice    openrouter/qwen/qwen3-235b-a22b-2507          req=2 tok=36+73 cost=$0.000069
+bob      ollama/qwen3:1.7b                             req=2 tok=46+160 cost=$0.000000
+total cost: $0.000069 -> cost_by_user_model.csv

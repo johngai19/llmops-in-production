@@ -1,0 +1,8 @@
+config: canary_percent=10 rollback=False
+10% canary over 1000 users: {'stable': 920, 'canary': 80}
+stable routing for same user: ok
+config: canary_percent=10 rollback=True
+after rollback: {'stable': 1000, 'canary': 0}
+config: canary_percent=50 rollback=False
+50% canary over 1000 users: {'stable': 491, 'canary': 509}
+config: canary_percent=10 rollback=False

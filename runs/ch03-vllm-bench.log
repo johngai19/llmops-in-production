@@ -1,0 +1,5 @@
+served model: Qwen/Qwen3-4B-AWQ
+requests=16 concurrency=8 wall=1.73s
+throughput: 9.24 req/s, 591.4 output tok/s
+latency s: min=0.783 p50=0.863 max=0.87
+[{"idx": 0, "latency_s": 0.846, "completion_tokens": 64}, {"idx": 1, "latency_s": 0.857, "completion_tokens": 64}, {"idx": 2, "latency_s": 0.859, "completion_tokens": 64}, {"idx": 3, "latency_s": 0.859, "completion_tokens": 64}]

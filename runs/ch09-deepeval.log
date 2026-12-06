@@ -1,0 +1,86 @@
+Q001 prepared: gold=['MAN-097'] got=['MAN-097']
+Q002 prepared: gold=['PRO-013'] got=['PRO-013']
+Q003 prepared: gold=['PRO-036'] got=['PRO-033']
+✨ You're running DeepEval's latest Faithfulness Metric! (using 
+openrouter:qwen/qwen3-235b-a22b-2507, strict=False, async_mode=True)...
+✨ You're running DeepEval's latest Answer Relevancy Metric! (using 
+openrouter:qwen/qwen3-235b-a22b-2507, strict=False, async_mode=True)...
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ 🚀 DeepEval Evaluation Results                                               │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│  ❌ test_case_0                                                              │
+│  ├──   Input:            按 V2.1 版手册，HY-D200 的润滑油更换周期是多少？    │
+│  │     Actual Output:    润滑油更换的周期为每 6000 小时 一次。               │
+│  └── Metrics                                                                 │
+│       Status ┃ Metric           ┃ Score ┃ Threshold ┃ Reason                 │
+│      ━━━━━━━━╇━━━━━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━  │
+│        FAIL  │ Faithfulness     │ 0.00  │ 0.50      │ The score is 0.00      │
+│              │                  │       │           │ because the actual     │
+│              │                  │       │           │ output incorrectly     │
+│              │                  │       │           │ generalizes the        │
+│              │                  │       │           │ lubrication            │
+│              │                  │       │           │ replacement cycle as   │
+│              │                  │       │           │ 6000 hours for all     │
+│              │                  │       │           │ equipment, while the   │
+│              │                  │       │           │ retrieval context      │
+│              │                  │       │           │ clearly states that    │
+│              │                  │       │           │ this interval only     │
+│              │                  │       │           │ applies to the         │
+│              │                  │       │           │ HY-D200 drive motor,   │
+│              │                  │       │           │ with other models      │
+│              │                  │       │           │ like HY-K55 and        │
+│              │                  │       │           │ HY-K75 having          │
+│              │                  │       │           │ shorter intervals of   │
+│              │                  │       │           │ 2000 and 4000 hours    │
+│              │                  │       │           │ respectively, making   │
+│              │                  │       │           │ the claim misleading   │
+│              │                  │       │           │ and factually          │
+│              │                  │       │           │ inconsistent with      │
+│              │                  │       │           │ the context.           │
+│        PASS  │ Answer Relevancy │ 1.00  │ 0.50      │ The score is 1.00      │
+│              │                  │       │           │ because the output     │
+│              │                  │       │           │ perfectly ...          │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ ✅ test_case_1 (Passed 2 metrics)                                            │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ ✅ test_case_2 (Passed 2 metrics)                                            │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Aggregate Metrics                                                            │
+│                                                                              │
+│  Metric            ┃ Average Score  ┃ Pass Rate                     ┃ Total  │
+│ ━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━ │
+│  Faithfulness      │ 0.67           │ 66.67% | passed=2 | failed=1  │ 3      │
+│  Answer Relevancy  │ 1.00           │ 100.00% | passed=3 | failed=0 │ 3      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+⚠ WARNING: No hyperparameters logged.
+» Log hyperparameters to attribute prompts and models to your test runs.
+
+================================================================================
+
+
+✓ Evaluation completed 🎉! (time taken: 18.6s | token cost: None)
+» Test Results (3 total tests):
+   » Pass Rate: 66.67% | Passed: 2 | Failed: 1
+
+ ===============================================================================
+= 
+
+» Want to share evals with your team, or a place for your test cases to live? ❤️
+🏡
+  » Run 'deepeval view' to analyze and save testing results on Confident AI.
+
+
+{'input': 'HY-B200 报故障码 EB01（排气温度过高）应如何处理？', 'Faithfulness': 1.0, 'Answer Relevancy': 1.0}
+{'input': 'HY-K55 报故障码 EK04（油压低于下限）应如何处理？', 'Faithfulness': 1.0, 'Answer Relevancy': 1.0}
+{'input': '按 V2.1 版手册，HY-D200 的润滑油更换周期是多少？', 'Faithfulness': 0.0, 'Answer Relevancy': 1.0}
+wrote /home/ccbox/llmops-book-code/code/ch09/eval_results.json

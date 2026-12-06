@@ -1,0 +1,6 @@
+token bucket burst of 6 (burst=3): allowed=3 rejected=3
+after 1.1s refill: allowed=True
+phase1 both up:       primary-cloud
+phase2 primary down:  backup-cloud
+phase3 both down:     extractive-fallback | answer: 润滑油更换的周期为每 2000 小时 一次。
+served_by counts: {'primary-cloud': 1, 'backup-cloud': 1, 'extractive-fallback': 1}
