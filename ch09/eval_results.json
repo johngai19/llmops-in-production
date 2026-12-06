@@ -1,0 +1,17 @@
+[
+  {
+    "input": "HY-B200 报故障码 EB01（排气温度过高）应如何处理？",
+    "Faithfulness": 1.0,
+    "Answer Relevancy": 1.0
+  },
+  {
+    "input": "HY-K55 报故障码 EK04（油压低于下限）应如何处理？",
+    "Faithfulness": 1.0,
+    "Answer Relevancy": 1.0
+  },
+  {
+    "input": "按 V2.1 版手册，HY-D200 的润滑油更换周期是多少？",
+    "Faithfulness": 0.0,
+    "Answer Relevancy": 1.0
+  }
+]
