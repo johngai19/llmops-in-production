@@ -1,0 +1,17 @@
+{"event": "authorize_denied", "tenant": "team-a", "model": "kb-pro", "reason": "model_not_allowed"}
+{"event": "authorize_denied", "tenant": "team-x", "reason": "unknown_tenant"}
+{"event": "authorize_checks", "results": [true, false, false]}
+{"event": "cost", "tenant": "team-a", "amount_usd": 0.09, "quota_usd": 2.0, "usage_pct": 4.5}
+{"event": "cost", "tenant": "team-b", "amount_usd": 3.735, "quota_usd": 1.0, "usage_pct": 373.5}
+{"event": "cost", "tenant": "team-c", "amount_usd": 0.249, "quota_usd": 2.0, "usage_pct": 12.4}
+{"event": "anomaly", "tenant": "team-b", "tokens": 6000, "median": 420, "rule": "single_request_over_5x_median"}
+{"event": "load_step", "concurrency": 1, "rps": 9.5, "p50_ms": 100}
+{"event": "load_step", "concurrency": 4, "rps": 39.5, "p50_ms": 100}
+{"event": "load_step", "concurrency": 8, "rps": 38.0, "p50_ms": 198}
+{"event": "load_step", "concurrency": 16, "rps": 39.0, "p50_ms": 410}
+{"event": "load_step", "concurrency": 32, "rps": 39.2, "p50_ms": 820}
+{"event": "capacity", "peak_rps": 39.5, "decision": "p50 at concurrency 16 reaches 410 ms; add one replica or raise the service concurrency limit after checking the backend quota"}
+{"event": "reflow_sample", "user_hash": "c6c289e4", "question": "退货电话是 [PHONE] 吗", "pool": "general"}
+{"event": "reflow_sample", "user_hash": "d92b69cf", "question": "发票问题联系 [EMAIL]", "pool": "general"}
+{"event": "reflow_sample", "user_hash": "92303aa0", "question": "某个知识库外的问题", "pool": "failure"}
+{"event": "reflow_summary", "unique": 3, "general": 2, "failure": 1}

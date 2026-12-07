@@ -1,0 +1,7 @@
+cost team=team-a amount=$0.0900 quota=$2.00 usage_pct=4.5
+cost team=team-b amount=$0.1350 quota=$1.00 usage_pct=13.5
+cost team=team-c amount=$0.2490 quota=$2.00 usage_pct=12.4
+saturation_rps=39.5 first_saturation_concurrency=4
+decision rule: p50 over 400ms at concurrency 16, add one replica or raise service concurrency limit after checking backend quota
+
+ccbox rerun matched local output (see FACTS expansion entry 2026-12-07).

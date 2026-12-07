@@ -1,0 +1,27 @@
+{"event": "canary_split", "pct": 10, "users": 1000, "canary": 93}
+{"event": "canary_split", "pct": 50, "users": 1000, "canary": 490}
+{"event": "ask", "user": "user-0", "group": "stable", "source": "model", "latency_ms": 0.02}
+{"event": "ask", "user": "user-1", "group": "stable", "source": "model", "latency_ms": 0.01}
+{"event": "ask", "user": "user-2", "group": "stable", "source": "model", "latency_ms": 0.01}
+{"event": "ask", "user": "user-3", "group": "canary", "source": "model", "latency_ms": 0.01}
+{"event": "ask", "user": "user-4", "group": "stable", "source": "model", "latency_ms": 0.01}
+{"event": "ask", "user": "user-5", "group": "canary", "source": "cache", "latency_ms": 0.01}
+{"event": "ask", "user": "user-6", "group": "canary", "source": "cache", "latency_ms": 0.01}
+{"event": "ask", "user": "user-7", "group": "stable", "source": "cache", "latency_ms": 0.0}
+{"event": "ask", "user": "user-8", "group": "stable", "source": "cache", "latency_ms": 0.0}
+{"event": "ask", "user": "user-9", "group": "stable", "source": "cache", "latency_ms": 0.0}
+{"event": "cache_check", "hits": 5, "misses": 5}
+{"event": "ratelimit_check", "allowed": 5, "rejected": 3}
+{"event": "ask", "user": "eval-user", "group": "canary", "source": "model", "latency_ms": 0.01}
+{"event": "eval_case", "question": "退货期限是几天", "passed": true}
+{"event": "ask", "user": "eval-user", "group": "canary", "source": "model", "latency_ms": 0.01}
+{"event": "eval_case", "question": "退货运费由谁承担", "passed": true}
+{"event": "ask", "user": "eval-user", "group": "canary", "source": "model", "latency_ms": 0.0}
+{"event": "eval_case", "question": "发票如何开具", "passed": true}
+{"event": "ask", "user": "eval-user", "group": "canary", "source": "model", "latency_ms": 0.0}
+{"event": "eval_case", "question": "优惠券可以叠加吗", "passed": true}
+{"event": "ask", "user": "eval-user", "group": "canary", "source": "model", "latency_ms": 0.0}
+{"event": "eval_case", "question": "发货需要多久", "passed": true}
+{"event": "eval_gate", "passed": 5, "total": 5, "decision": "GO"}
+{"event": "rollback_check", "canary_after_rollback": 0}
+{"event": "summary", "stats": {"cache_hit": 5, "cache_miss": 5, "rejected": 0, "served": 10}, "cost_rows": 10, "gate_go": true}

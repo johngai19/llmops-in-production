@@ -1,0 +1,4 @@
+drill=gateway_down served_by=fallback recovered=True
+drill=backend_timeout requests=3 timed_out=2 action=circuit_open_then_half_open
+drill=cache_stampede requests=100 distinct_keys=7 coalesced=93 action=singleflight_and_jittered_ttl
+drill=eval_gate_block scores=[1.0, 1.0, 0.0] blocked=True action=hold_release_and_inspect_failed_case
