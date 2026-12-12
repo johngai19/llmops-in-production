@@ -4,7 +4,7 @@ service:
   max_concurrent: 16
 llm:
   base_url: "https://openrouter.ai/api/v1"
-  model: "qwen/qwen3-235b-a22b-2507"
+  model: "qwen/qwen3.5-397b-a17b"
 cache:
   exact_ttl_s: 3600
   semantic_threshold: 0.80
