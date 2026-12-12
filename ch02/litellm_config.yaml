@@ -6,11 +6,11 @@
 model_list:
   - model_name: kb-fast
     litellm_params:
-      model: ollama/qwen3:1.7b
+      model: ollama/qwen3.5:2b
       api_base: http://127.0.0.1:11434
   - model_name: kb-smart
     litellm_params:
-      model: openrouter/qwen/qwen3-235b-a22b-2507
+      model: openrouter/qwen/qwen3.5-397b-a17b
       api_key: os.environ/OPENROUTER_API_KEY
 
 general_settings:
