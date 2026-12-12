@@ -7,7 +7,7 @@
 2) 聚合：按 user × model 汇总请求数与 token，按单价表折算成本，
    输出归属表（CSV + 控制台）。
 
-单价为演示用占位价（每百万 token，美元），真实口径以供应商价目为准。
+单价按成书时供应商价目填入（每百万 token，美元），价目变动时以供应商现行价目为准。
 本地 Ollama 档位单价记 0——它的成本在电费与硬件，不在 token 账上，
 报表里单列请求数正是为了让这种差异可见。
 """
@@ -23,9 +23,9 @@ from pathlib import Path
 HERE = Path(__file__).parent
 LOG = HERE / "usage_log.jsonl"
 
-PRICE_PER_M = {  # (input, output) USD per 1M tokens, demo prices
-    "ollama/qwen3:1.7b": (0.0, 0.0),
-    "openrouter/qwen/qwen3-235b-a22b-2507": (0.20, 0.85),
+PRICE_PER_M = {  # (input, output) USD per 1M tokens, vendor list prices
+    "ollama/qwen3.5:2b": (0.0, 0.0),
+    "openrouter/qwen/qwen3.5-397b-a17b": (0.50, 3.60),
 }
 
 QUESTIONS = [
@@ -39,9 +39,9 @@ def generate_log() -> None:
     from litellm import completion
 
     plan = [
-        ("alice", "ollama/qwen3:1.7b", {"api_base": "http://127.0.0.1:11434"}),
-        ("bob", "ollama/qwen3:1.7b", {"api_base": "http://127.0.0.1:11434"}),
-        ("alice", "openrouter/qwen/qwen3-235b-a22b-2507", {}),
+        ("alice", "ollama/qwen3.5:2b", {"api_base": "http://127.0.0.1:11434"}),
+        ("bob", "ollama/qwen3.5:2b", {"api_base": "http://127.0.0.1:11434"}),
+        ("alice", "openrouter/qwen/qwen3.5-397b-a17b", {}),
     ]
     rows = []
     for user, model, extra in plan:
