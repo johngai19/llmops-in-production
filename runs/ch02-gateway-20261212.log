@@ -1,0 +1,40 @@
+proxy: liveliness ok
+[kb-fast] model=kb-fast 16.09s usage={'completion_tokens': 120, 'prompt_tokens': 25, 'total_tokens': 145}
+  reply: ''
+--- proxy log tail ---
+litellm.exceptions.AuthenticationError: litellm.AuthenticationError: AuthenticationError: OpenrouterException - No cookie auth credentials found
+
+LiteLLM: model group 'kb-smart' failed with the error above. No fallback was attempted.
+INFO:     127.0.0.1:36066 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [2009208]
+Traceback (most recent call last):
+  File "/home/ccbox/llmops-book-code/code/ch02/run_gateway.py", line 82, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/ccbox/llmops-book-code/code/ch02/run_gateway.py", line 65, in main
+    out = chat(tier, prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/ccbox/llmops-book-code/code/ch02/run_gateway.py", line 34, in chat
+    with urllib.request.urlopen(req, timeout=600) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 401: Unauthorized
