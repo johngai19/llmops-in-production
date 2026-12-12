@@ -18,11 +18,11 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 from shared.kb import get_kb, load_eval  # noqa: E402
 
 OLLAMA = "http://127.0.0.1:11434"
-JUDGE_MODEL = "qwen3:1.7b"
+JUDGE_MODEL = "qwen3.5:2b"
 # 裁判后端可切换：本地小模型作裁判时 JSON 遵循性弱、重试多；
 # JUDGE_BACKEND=openrouter 时改用云端模型作裁判（钥经环境变量注入）。
 JUDGE_BACKEND = __import__("os").environ.get("JUDGE_BACKEND", "ollama")
-OPENROUTER_MODEL = "qwen/qwen3-235b-a22b-2507"
+OPENROUTER_MODEL = "qwen/qwen3.5-397b-a17b"
 
 
 def ollama_chat(prompt: str) -> str:
@@ -34,7 +34,8 @@ def ollama_chat(prompt: str) -> str:
                 "messages": [{"role": "user", "content": prompt}],
                 "stream": False,
                 "think": False,  # 裁判只要结论，不要思维链——否则单次裁决慢一个量级
-                "options": {"num_predict": 512},
+                "format": "json",  # 裁判输出一律走 JSON 模式，避免 deepeval 解析结构化输出时失败
+                "options": {"num_predict": 512, "temperature": 0},
             }
         ).encode(),
         headers={"Content-Type": "application/json"},
